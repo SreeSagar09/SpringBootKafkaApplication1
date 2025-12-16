@@ -1,0 +1,12 @@
+A simple kafka producer spring boot application:
+Programs:
+* SpringBootKafkaApplication1Application.java
+* AppCotroller.java
+* KafkaMessageProducerService.java
+* KafkaMessageProducerServiceImpl.java
+Notes:
+* We can consume message using console by below command:
+D:\Softwares\kafka> .\bin\windows\kafka-console-consumer.bat --topic demo-topic --bootstrap-server localhost:9092
+Output:
+To send message rest end point:
+http://localhost:8080/SpringBootKafkaApplication1/app/sendMessage
